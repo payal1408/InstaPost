@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5b6dfc, #7b3fe4);
+}
+
+/* Main Section */
+
+.create-post-section {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Wrapper */
+
+.post-wrapper {
+  width: 1100px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 80px;
+}
+
+/* Left Side */
+
+.left-side {
+  color: white;
+}
+
+.heading {
+  font-size: 85px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  line-height: 95px;
+  text-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.sub-heading {
+  margin-top: 20px;
+  font-size: 22px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Right Side Card */
+
+.right-side {
+  width: 430px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Form */
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* File Input */
+
+.post-form input[type="file"] {
+  padding: 18px;
+  border: 2px dashed rgba(255, 255, 255, 0.5);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.post-form input[type="file"]:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Caption Input */
+
+.post-form input[type="text"] {
+  padding: 18px;
+  border: none;
+  outline: none;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.post-form input[type="text"]::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.post-form input[type="text"]:focus {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Button */
+
+.post-form button {
+  padding: 18px;
+  border: none;
+  border-radius: 15px;
+  background: white;
+  color: #6d28d9;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.post-form button:hover {
+  transform: translateY(-3px);
+  background: #f3f4f6;
+}
+
+/* Responsive */
+
+@media(max-width: 950px) {
+
+  .post-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 60px;
+    line-height: 70px;
+  }
+
+  .right-side {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+
+/* Feed Section */
+.feed-section {
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 60px;
+
+  background: linear-gradient(135deg,
+      #4f46e5,
+      #7c3aed,
+      #9333ea);
+}
+
+/* Heading */
+.feed-heading {
+  text-align: center;
+  color: white;
+  font-size: 55px;
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Feed Container */
+.feed-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 35px;
+}
+
+/* Post Card */
+
+.post-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.post-card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+
+.post-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+/* Content */
+
+.post-content {
+  padding: 20px;
+}
+
+.post-content p {
+  color: white;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* Empty */
+
+.empty-post {
+  color: white;
+  text-align: center;
+  width: 100%;
+}
